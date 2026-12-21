@@ -14,8 +14,21 @@ for some background, see the tiny football.txt readme/docu
 
 ## (a nano) format
 
+```
+= PREMIER LEAGUE 2026/27
+
+  ▪ Matchday 1
+    2026-08-15
+      13:30  Everton v Aston Villa  1-2   @ Goodison Park
+      16:00  Arsenal v Chelsea      2-1   @ Emirates Stadium
+    2026-08-16
+      18:30  Liverpool v Man City         @ Anfield
+
+```
+
+
 line oriented:
-- (document) heading / competition line (starting with `=` or `==` or `===` depending on heading level, that is, h1, h2, h3, etc.)
+- (document) heading line (starting with `=` or `==` or `===` depending on heading level, that is, h1, h2, h3, etc.)
 - round (header) line (starting with `▪`)
 - date (header) line
 - match line
@@ -25,8 +38,8 @@ note - all lines other than match lines are optional
 
 match line rules:
 - one match per line
-- v separates the teams
-- scores, dates, times, venue (geo tree), and match status are optional
+- v separates the (home and away) teams
+- scores, dates, times, venue (geo tree), and (match) status are optional
 
 
 note - comment lines starting with `#` get stripped / auto-removed / ignored
@@ -84,20 +97,28 @@ score          := SCORE | SCORE_FULL
 
 score details format:
 
-```
-# SCORE
-Arsenal v Chelsea   1-1             # (reported) result - might be FT or AET or awarded or ??
-##  use  1-1 FT        to confirm (known) full-time score duration to parser
-##                        instead of keeping duration unkown/undecided - why? why not?
+(I) SCORE
 
-# SCORE_FULL
+```
+Arsenal v Chelsea   1-1             # (reported) result - might be FT or AET or awarded or ??
+```
+<!--
+   use  1-1 FT        to confirm (known) full-time score duration to parser
+                        instead of keeping duration unkown/undecided - why? why not?
+-->
+
+
+
+(II) SCORE_FULL
+
+```
 ## with half time
-Arsenal  v Chelsea   1-1 (0-1)        # FT (HT)
+Arsenal v Chelsea   1-1 (0-1)        # FT (HT)
 
 ## with (after) extra time
-Arsenal München v Chelsea   1-1 aet                      # ET
-Arsenal München v Chelsea   1-1 aet (1-1)                # ET (FT)
-Arsenal München v Chelsea   1-1 aet (1-1, 0-0)           # ET (FT, HT)
+Arsenal v Chelsea   1-1 aet                      # ET
+Arsenal v Chelsea   1-1 aet (1-1)                # ET (FT)
+Arsenal v Chelsea   1-1 aet (1-1, 0-0)           # ET (FT, HT)
 
 ## with penalty shootout
 Arsenal v Chelsea   1-1 aet, 3-4 pen             # ET,          PEN
@@ -106,8 +127,8 @@ Arsenal v Chelsea   1-1 aet (1-1, 0-0), 3-4 pen  # ET (FT, HT), PEN
 Arsenal v Chelsea   3-4 pen                      #              PEN
 
 Arsenal v Chelsea   1-1, 3-4 pen                 #     FT,      PEN - no extra time!
+Arsenal v Chelsea   1-1 (0-1), 3-4 pen           #     FT (HT), PEN - no extra time!
 ```
-
 
 <!--
 
@@ -178,10 +199,10 @@ Arsenal v Chelsea 2-1 [void]
 ▪ Quarter-finals - 1st Leg
 2024-04-01
   20:45   FC Barcelona        v Atlético Madrid    1-1  @ Camp Nou, Barcelona
-  20:45   Manchester United   v Bayern München     1-1  @ Old Trafford, Manchester
+          Manchester United   v Bayern München     1-1  @ Old Trafford, Manchester
 2024-04-02
   20:45   Real Madrid         v Borussia Dortmund  3-0  @ Santiago Bernabéu, Madrid
-  20:45   Paris Saint-Germain v Chelsea FC         3-1  @ Parc des Princes, Paris
+          Paris Saint-Germain v Chelsea FC         3-1  @ Parc des Princes, Paris
 
 ...
 ```
