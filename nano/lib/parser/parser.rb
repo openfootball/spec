@@ -105,6 +105,23 @@ class Parser
       error( "duplicate h1/title", tok )
     else
        @title = tok.value
+
+##
+## convenience hack
+##   try to extract year in the format of 2026 or 2026/7 or 2026/2027
+##                                                2026-27 or 2026-2027
+      if m=@title.match( %r{
+                           \b (?<start_year> \d{4})
+                              (?:
+                                  [/-] (?: \d{1,2}|\d{4})
+                              )?
+                            \b
+                           }x
+                     )
+          @last_year = m[:start_year].to_i(10)
+
+          puts "  [debug] _build_date - set running last_year to #{@last_year}; extracted from title"
+      end
     end
 
     @round = nil

@@ -1,33 +1,18 @@
 
 ## test alternate round markers
-##    ascii-style  ->   ::  or  --
-##    unicode      ->   ─
-##    todo/check - make sure there is no conflict
-##       with autoconverson of em/en-dash to plain dash
-##          for ─ !!
+##    ascii-style  ->   --
 
 ▪ Matchday 1
-:: Matchday 1
 -- Matchday 1
-─ Matchday 1
 
 ▪ Matchday 1 ▪
-:: Matchday 1 ::
 -- Matchday 1 --
-─ Matchday 1 ─
-
 
  ▪ Matchday 1 ▪▪▪▪▪
- :: Matchday 1 ::::::::::::::::::::::::::::
  -- Matchday 1 ------------------------
- ─ Matchday 1 ──────────────────────────────────
-
 
 ▪Matchday 1▪
-::Matchday 1::
 --Matchday 1--
-─Matchday 1─
-
 
 
 
@@ -47,8 +32,6 @@
 
 
 
-## add support for levels later!!
+## add support for (hierarchy) levels later!!
 ##   ▪▪ Leg 1
-##   ::: Leg 1
 ##   --- Leg 1
-##   ── Leg 1

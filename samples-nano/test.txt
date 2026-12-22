@@ -86,9 +86,36 @@
     20:45   Real Madrid         v Borussia Dortmund  3-0  @ Santiago Bernabéu, Madrid
 
 
+## try alternate "flat"-style
+
+▪ Quarter-finals - 1st Leg
+  2024-04-01 20:45   FC Barcelona        v Atlético Madrid    1-1  @ Camp Nou, Barcelona
+                     Manchester United   v Bayern München     1-1  @ Old Trafford, Manchester
+  2024-04-02 20:45   Real Madrid         v Borussia Dortmund  3-0  @ Santiago Bernabéu, Madrid
+
+
+
 == Bundesliga 2024/25
 ▪ Matchday 1
   Fri Aug 23
     20:30  Borussia Mönchengladbach v Bayer 04 Leverkusen 2-3
   Sat Aug 24
     15:30  1. FC Köln v Schalke 04 1-0
+
+
+## try alternate "flat"-style
+
+▪ Matchday 1
+  Fri Aug 23 20:30  Borussia Mönchengladbach v Bayer 04 Leverkusen  2-3
+  Sat Aug 24 15:30  1. FC Köln               v Schalke 04           1-0
+
+
+
+## try alternate round ascii-style
+##   and optional leading dash (-) for date header
+
+-- Matchday 1
+ - Fri Aug 23
+Borussia Mönchengladbach v Bayer 04 Leverkusen 2-3
+ - Sat Aug 24
+1. FC Köln v Schalke 04 1-0

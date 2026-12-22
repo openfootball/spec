@@ -68,9 +68,10 @@ module Nano
   if date
     ## assume 2020-09-19 date format!!
     data['date']  = date.is_a?( String ) ? date : date.strftime('%Y-%m-%d')
-
-    data['time']  = time           if time
   end
+
+  data['time']  = time           if time
+
 
 
     data['team1'] =  team1

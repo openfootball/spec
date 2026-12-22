@@ -42,11 +42,14 @@ HEADING_RE = %r{   \A
 
 # or
 
-## :: Round 1
-## -- Round 1
-## ─ Round 1   -- fix- fix - add unicode name here !!!
 ## ▪ Round 1   -- BLACK SMALL SQUARE e.g. ▪
-
+## -- Round 1
+##
+## :: Round 1
+## ─ Round 1   -- fix- fix - add unicode name here !!!
+##
+##  note:   :: Round 1  and
+##          ─ Round 1      RETIRED - NOT IN USE FOR NOW
 
 =begin
                      (?<text>
@@ -63,9 +66,8 @@ HEADING_RE = %r{   \A
 
 ROUND_HEADER_RE = %r{   \A
                            [ ]*   ## ignore leading spaces (if any)
-                         (?:   (?<marker>  [▪─])
+                         (?:   (?<marker>  ▪)
                             | -(?<marker>  -)
-                            | :(?<marker>  :)
                           )
                            [ ]*
                             #{ROUND_NAMES_RE}
@@ -78,9 +80,15 @@ ROUND_HEADER_RE = %r{   \A
                        }x
 
 
+##
+## note - date header allows optional leading dash (-)
+##   e.g.  -  Feb 4
+##    note -  optional leading spaces allowed; and space between dash and date required
 
  DATE_HEADER_RE = %r{ \A
                          [ ]*
+                            ## note - date header allows optional leading dash (-)
+                           (?:  -[ ]+  )?
                            #{DATE_RE}
                          [ ]*  ## ignore trailing spaces (if any)
                       \z

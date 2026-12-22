@@ -1,0 +1,47 @@
+                   = English Premier League 2026/27 =
+
+# Date       Fri Aug 21 2026 - Sun May 30 2027 (282d)
+# Teams      20
+# Matches    380
+
+
+
+-- Matchday 1 --
+Fri Aug 21 20:00  Arsenal FC              v Coventry City FC         3-0 (2-0)
+Sat Aug 22 12:30  Hull City AFC           v Manchester United FC     2-0 (2-0)
+           15:00  Ipswich Town FC         v Sunderland AFC           2-1 (1-1)
+                  Nottingham Forest FC    v Leeds United FC          0-1 (0-0)
+                  Everton FC              v Crystal Palace FC        2-0 (1-0)
+           17:30  Brentford FC            v Tottenham Hotspur FC     3-0 (2-0)
+Sun Aug 23 14:00  Manchester City FC      v AFC Bournemouth          2-1 (0-1)
+                  Brighton & Hove Albion FC v Aston Villa FC           4-0 (4-0)
+           16:30  Newcastle United FC     v Liverpool FC             2-2 (1-0)
+Mon Aug 24 20:00  Fulham FC               v Chelsea FC               2-3 (1-2)
+
+-- Matchday 2 --
+Fri Aug 28 20:00  Crystal Palace FC       v Manchester City FC       1-4 (0-1)
+Sat Aug 29 12:30  Liverpool FC            v Nottingham Forest FC     2-2 (0-1)
+           15:00  AFC Bournemouth         v Everton FC               1-1 (1-0)
+                  Coventry City FC        v Hull City AFC            0-1 (0-0)
+           17:30  Tottenham Hotspur FC    v Newcastle United FC      0-2 (0-0)
+Sun Aug 30 14:00  Sunderland AFC          v Fulham FC                1-0 (0-0)
+                  Chelsea FC              v Brighton & Hove Albion FC  4-3 (3-1)
+                  Leeds United FC         v Brentford FC             1-1 (0-1)
+           16:30  Manchester United FC    v Ipswich Town FC          5-2 (1-1)
+Mon Aug 31 20:00  Aston Villa FC          v Arsenal FC               0-1 (0-0)
+
+
+## ...
+
+
+-- Matchday 10 --
+Sat Nov 7 15:00  Arsenal FC              v Hull City AFC
+                 Nottingham Forest FC    v Manchester City FC
+                 Leeds United FC         v Tottenham Hotspur FC
+                 Fulham FC               v Newcastle United FC
+                 Everton FC              v Coventry City FC
+                 Crystal Palace FC       v Liverpool FC
+                 Sunderland AFC          v Chelsea FC
+                 Ipswich Town FC         v AFC Bournemouth
+                 Brighton & Hove Albion FC v Brentford FC
+                 Manchester United FC    v Aston Villa FC

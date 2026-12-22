@@ -1,0 +1,41 @@
+= Copa Libertadores de América 1999
+
+# see https://www.rsssf.org/sacups/copa99.html
+
+
+# Final      Jun 2 & 16
+#
+# Deportivo Cali (Col) v Palmeiras (Bra)   1-0  1-2  2-2agg  3-4p
+#
+# 1st leg.  Cali, 2- 6-1999
+# 2nd leg.  Morumbi, São Paulo, 16- 6-1999
+
+
+
+▪ Final, 1st leg ▪  Jun 2 1999 @ Cali
+    Deportivo Cali v Palmeiras    1-0
+▪ Final, 2nd leg ▪  Jun 16 @ Morumbi, São Paulo
+   Palmeiras v Deportivo Cali   2-1, 3-4 pen.       ## (2-2 agg)
+
+
+#
+#  try different variant/style - why? why not?
+#
+# ▪Final
+# ▪▪1st leg▪  Jun 2 1999 @ Cali
+# ▪▪2nd leg▪  Jun 16 @Morumbi, São Paulo
+#
+# ▪ Final
+#  Jun 2   @ Cali                ▪ 1st leg
+#  Jun 16  @ Morumbi, São Paulo  ▪ 2nd leg
+#
+# ▪Final
+# ▪▪1st leg  @Cali  - Jun 2 1999
+#    Deportivo Cali v Palmeiras    1-0
+# ▪▪2nd leg  @Morumbi, São Paulo  - Jun 16
+#
+#   @Cali  - Jun 2 1999
+#   @Morumbi, São Paulo  - Jun 16
+#
+#   Jun 2 1999 @ Cali
+#   Jun 16 @ Morumbi, São Paulo
