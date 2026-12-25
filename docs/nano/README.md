@@ -26,6 +26,10 @@ for some background, see the tiny football.txt readme/docu
 
 ```
 
+> [!TIP]
+> try the online football.txt (nano edition) lexer @ <https://openfootball.github.io/spec/nano/lexer>
+
+
 
 line oriented:
 - (document) heading line (starting with `=` or `==` or `===` depending on heading level, that is, h1, h2, h3, etc.)
